@@ -25,3 +25,6 @@ The main reason for my website development's slow pace is due to my learning goa
 Here are the sections I still have left to do, and the technologies I plan on learning to develop them: 
 * Software Projects - I plan on learning/using REACT
 * Other Projects - I plan on learning/using Node/Express MVC based web frameworks OR using a Java web framework
+
+# Man, you really like to document things 
+I really do, it makes me feel accomplished and it allows me to show others exactly what I learned, what experience I gained, and what thought process I used in the creation of my projects. 
