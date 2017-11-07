@@ -20,6 +20,12 @@ New technologies I learned and used:
 - HandlebarsJS templating 
 (more information available [here](http://haodafan.com/webprojects/webAbout.html)) 
 
+## (Old Website)
+New technologies I learned and used:
+- HTML
+- CSS
+- Basic Javascript/Jquery
+
 # Why is this website STILL in development? 
 The main reason for my website development's slow pace is due to my learning goals. My website is not a single application that I developed at once and uses one set of technologies throughout. Each particular section is developed with a new technology and learning goal in mind. 
 Here are the sections I still have left to do, and the technologies I plan on learning to develop them: 
