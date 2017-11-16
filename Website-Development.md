@@ -20,6 +20,11 @@ New technologies I learned and used:
 - HandlebarsJS templating 
 (more information available [here](http://haodafan.com/webprojects/webAbout.html)) 
 
+## Software Projects
+New technologies I learned and used: 
+- React
+- Bootstrap 4
+
 ## (Old Website)
 New technologies I learned and used:
 - HTML
@@ -29,7 +34,6 @@ New technologies I learned and used:
 # Why is this website STILL in development? 
 The main reason for my website development's slow pace is due to my learning goals. My website is not a single application that I developed at once and uses one set of technologies throughout. Each particular section is developed with a new technology and learning goal in mind. 
 Here are the sections I still have left to do, and the technologies I plan on learning to develop them: 
-* Software Projects - I plan on learning/using REACT
 * Other Projects - I plan on learning/using Node/Express MVC based web frameworks OR using a Java web framework to render the page from a backend server. 
 * Hire-me - I plan on re-making the Hire-me page to be more modular, template-based, and pretty. For now, I have a plain static HTML/CSS/Bootstrap page. 
 
