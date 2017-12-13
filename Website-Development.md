@@ -37,5 +37,7 @@ Here are the sections I still have left to do, and the technologies I plan on le
 * Other Projects - I plan on learning/using Node/Express MVC based web frameworks OR using a Java web framework to render the page from a backend server. 
 * Hire-me - I plan on re-making the Hire-me page to be more modular, template-based, and pretty. For now, I have a plain static HTML/CSS/Bootstrap page. 
 
+Another thing I still have to do is Un-uglify it! Currently, my website still looks super duper ugly. That needs to change. I am currently in the process of unuglifying it, and I'll start with removing the purple background. Despite purple being my favorite color ever, having this much purple is really too much, and not at all how purple is meant to be used. Purple is a symbol of royalty, power, and wealth, as in ancient times, only the most powerful of rulers could afford it. So I too, must use it sparingly. 
+
 # Man, you really like to document things 
 I really do, it makes me feel accomplished and it allows me to show others exactly what I learned, what experience I gained, and what thought process I used in the creation of my projects. 
